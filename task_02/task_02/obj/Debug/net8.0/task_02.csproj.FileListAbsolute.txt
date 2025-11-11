@@ -1,0 +1,15 @@
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\bin\Debug\net8.0\task_02.exe
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\bin\Debug\net8.0\task_02.deps.json
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\bin\Debug\net8.0\task_02.runtimeconfig.json
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\bin\Debug\net8.0\task_02.dll
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\bin\Debug\net8.0\task_02.pdb
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.AssemblyInfoInputs.cache
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.AssemblyInfo.cs
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.csproj.CoreCompileInputs.cache
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.sourcelink.json
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.dll
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\refint\task_02.dll
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.pdb
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\task_02.genruntimeconfig.cache
+C:\Users\EbaPb2007\Desktop\C#\laba_08\task_02\task_02\obj\Debug\net8.0\ref\task_02.dll
